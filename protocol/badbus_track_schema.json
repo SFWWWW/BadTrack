@@ -1,0 +1,240 @@
+{
+  "schema_name": "BadBus",
+  "schema_version": 1,
+  "extension_name": "BadTrack",
+  "description": "BadTrack 低成本可穿戴羽毛球眼动仪通信与时间同步契约（100% 向后兼容 BadArm/BadStep/BadEject BadBus v1，新增 device_type=7/8 眼动/POV 节点与 pkt_type=0x40..0x43 数据/同步脉冲/控制/遥测包；单包严格 <=250 字节，原生兼容 Wi-Fi UDP 与 ESP-NOW）",
+  "endianness": "little-endian",
+  "max_packet_bytes": 250,
+  "header": {
+    "struct_format": "<2sBBBBHIQ",
+    "size_bytes": 20,
+    "fields": [
+      {
+        "name": "magic",
+        "type": "char[2]",
+        "offset": 0,
+        "size": 2,
+        "fixed_value": "BA",
+        "description": "协议魔数标识，用于过滤非 BadBus 流量"
+      },
+      {
+        "name": "version",
+        "type": "uint8",
+        "offset": 2,
+        "size": 1,
+        "fixed_value": 1,
+        "description": "协议版本号"
+      },
+      {
+        "name": "pkt_type",
+        "type": "uint8",
+        "offset": 3,
+        "size": 1,
+        "enum": {
+          "HEARTBEAT": 1,
+          "SYNC_REQ": 2,
+          "SYNC_RESP": 3,
+          "ARMBAND_BATCH": 16,
+          "INSOLE_BATCH": 32,
+          "EJECTOR_TELEMETRY": 48,
+          "EJECTOR_CMD_PREPARE": 49,
+          "EJECTOR_CMD_FIRE": 50,
+          "EJECTOR_EVENT": 51,
+          "EJECTOR_ESTOP": 52,
+          "EYETRACK_BATCH": 64,
+          "EYETRACK_SYNC_PULSE": 65,
+          "EYETRACK_CMD": 66,
+          "EYETRACK_STATUS": 67
+        },
+        "description": "数据包类型（0x01..0x34 继承生态既有段；0x40..0x43 为 BadTrack 专段）"
+      },
+      {
+        "name": "device_type",
+        "type": "uint8",
+        "offset": 4,
+        "size": 1,
+        "enum": {
+          "ARMBAND_4CH_IMU": 1,
+          "INSOLE_LEFT": 2,
+          "INSOLE_RIGHT": 3,
+          "RACKET_IMU": 4,
+          "CAMERA_NODE": 5,
+          "SHUTTLE_EJECTOR": 6,
+          "EYE_TRACKER_GLASSES": 7,
+          "POV_CAMERA_NODE": 8
+        },
+        "description": "设备节点类型（7=ESP32-S3 红外眼动眼镜主节点，8=V0 第二块 ESP32-S3-CAM 第一视角节点）"
+      },
+      {
+        "name": "device_id",
+        "type": "uint8",
+        "offset": 5,
+        "size": 1,
+        "range": [0, 254],
+        "description": "设备编号（0=场边上位机，1~254=球场穿戴节点）"
+      },
+      {
+        "name": "payload_len",
+        "type": "uint16",
+        "offset": 6,
+        "size": 2,
+        "description": "紧随包头后的负载字节数"
+      },
+      {
+        "name": "seq",
+        "type": "uint32",
+        "offset": 8,
+        "size": 4,
+        "description": "单调递增包序号，用于统计丢包率"
+      },
+      {
+        "name": "timestamp_us",
+        "type": "uint64",
+        "offset": 12,
+        "size": 8,
+        "description": "发包方单调微秒时钟"
+      }
+    ]
+  },
+  "enums": {
+    "eyetrack_mode": {
+      "IDLE": 0,
+      "CALIBRATION_WIFI_PREVIEW": 1,
+      "MATCH_SD_RECORDING": 2,
+      "FAULT_IR_SAFETY": 3
+    },
+    "eyetrack_cmd_code": {
+      "SET_IDLE": 0,
+      "START_CAL_PREVIEW": 1,
+      "START_SD_REC": 2,
+      "STOP_SD_REC": 3,
+      "TRIGGER_SYNC_PULSE": 4,
+      "SET_IR_PWM": 5
+    },
+    "status_flag_bits": {
+      "0": "SD_MOUNTED",
+      "1": "SD_RECORDING",
+      "2": "WIFI_PREVIEW_ACTIVE",
+      "3": "IMU_PRESENT",
+      "4": "IR_LED_ON",
+      "5": "IR_SAFETY_CLAMPED",
+      "6": "CHARGING_LOCK_ACTIVE",
+      "7": "SLIP_IMPACT_ALERT"
+    }
+  },
+  "payloads": {
+    "HEARTBEAT": {
+      "pkt_type": 1,
+      "struct_format": "<HH",
+      "payload_bytes": 4,
+      "total_packet_bytes": 24,
+      "fields": [
+        {"name": "flags", "type": "uint16", "description": "status_flag_bits 位图"},
+        {"name": "battery_mv", "type": "uint16", "description": "3.7V 锂电池电压 (mV)"}
+      ]
+    },
+    "SYNC_REQ": {
+      "pkt_type": 2,
+      "struct_format": "<QQQ",
+      "payload_bytes": 24,
+      "total_packet_bytes": 44,
+      "fields": [
+        {"name": "t1_device_us", "type": "uint64", "description": "设备发出时刻"},
+        {"name": "t2_host_rx_us", "type": "uint64", "description": "请求包可填 0 或上次 offset"},
+        {"name": "t3_host_tx_us", "type": "uint64", "description": "请求包可填 0 或上次 rtt"}
+      ]
+    },
+    "SYNC_RESP": {
+      "pkt_type": 3,
+      "struct_format": "<QQQ",
+      "payload_bytes": 24,
+      "total_packet_bytes": 44,
+      "fields": [
+        {"name": "t1_device_us", "type": "uint64", "description": "回显设备 t1"},
+        {"name": "t2_host_rx_us", "type": "uint64", "description": "主机接收时刻"},
+        {"name": "t3_host_tx_us", "type": "uint64", "description": "主机回发时刻"}
+      ]
+    },
+    "EYETRACK_BATCH": {
+      "pkt_type": 64,
+      "direction": "device_to_host_and_sd",
+      "meta_struct_format": "<BBHHII",
+      "meta_bytes": 14,
+      "imu_sample_struct_format": "<6h",
+      "default_imu_count": 10,
+      "default_payload_bytes": 134,
+      "default_total_packet_bytes": 154,
+      "imu_rate_hz": 200,
+      "fields": [
+        {"name": "imu_count", "type": "uint8", "description": "本批携带头部 IMU 样本数 (默认 10 帧 = 50ms @ 200Hz)"},
+        {"name": "ir_pwm_pct", "type": "uint8", "description": "当前 850nm IR LED 占空比 (0..35 安全硬上限)"},
+        {"name": "flags", "type": "uint16", "description": "status_flag_bits 位图"},
+        {"name": "battery_mv", "type": "uint16", "description": "锂电池电压 (mV)"},
+        {"name": "eye_frame_idx", "type": "uint32", "description": "关联的 microSD 眼部视频最新帧号"},
+        {"name": "session_id", "type": "uint32", "description": "当前录制场次编号"}
+      ],
+      "units": {
+        "imu_accel": "1 milli-g per LSB (int16 * 0.001 = g)",
+        "imu_gyro": "0.1 deg/s per LSB (int16 * 0.1 = deg/s)"
+      }
+    },
+    "EYETRACK_SYNC_PULSE": {
+      "pkt_type": 65,
+      "direction": "device_to_host_and_sd",
+      "struct_format": "<IIHBBQ",
+      "payload_bytes": 20,
+      "total_packet_bytes": 40,
+      "fields": [
+        {"name": "pulse_id", "type": "uint32", "description": "单调递增同步脉冲编号（开局/每局间隙触发）"},
+        {"name": "eye_frame_idx", "type": "uint32", "description": "脉冲触发瞬间眼部摄像头帧号"},
+        {"name": "duration_ms", "type": "uint16", "description": "外侧可见光同步 LED 点亮时长 (推荐 60~100 ms，覆盖 >=2 帧视频)"},
+        {"name": "ir_marker_active", "type": "uint8", "description": "1=眼部画面同步写入 1 帧暗标记或元数据戳"},
+        {"name": "trigger_source", "type": "uint8", "description": "0=机身按键触发, 1=BadBus 上位机指令触发, 2=周期自动心跳脉冲"},
+        {"name": "pulse_device_ts_us", "type": "uint64", "description": "同步 LED 点亮上升沿的设备微秒时间戳"}
+      ]
+    },
+    "EYETRACK_CMD": {
+      "pkt_type": 66,
+      "direction": "host_to_device",
+      "struct_format": "<IBBHI",
+      "payload_bytes": 12,
+      "total_packet_bytes": 32,
+      "fields": [
+        {"name": "cmd_id", "type": "uint32", "description": "指令序号"},
+        {"name": "cmd_code", "type": "uint8", "description": "eyetrack_cmd_code 枚举值"},
+        {"name": "param_u8", "type": "uint8", "description": "附加参数（如 SET_IR_PWM 目标占空比，固件强制钳位 <=35）"},
+        {"name": "param_u16", "type": "uint16", "description": "附加参数（如同步脉冲持续时间 ms）"},
+        {"name": "session_id", "type": "uint32", "description": "START_SD_REC 时指定的场次编号"}
+      ]
+    },
+    "EYETRACK_STATUS": {
+      "pkt_type": 67,
+      "direction": "device_to_host",
+      "struct_format": "<BBHHHHIII",
+      "payload_bytes": 22,
+      "total_packet_bytes": 42,
+      "fields": [
+        {"name": "mode", "type": "uint8", "description": "eyetrack_mode 枚举值"},
+        {"name": "ir_pwm_pct", "type": "uint8", "description": "当前 IR LED 占空比 (0..35)"},
+        {"name": "flags", "type": "uint16", "description": "status_flag_bits 位图"},
+        {"name": "battery_mv", "type": "uint16", "description": "电池电压 (mV)"},
+        {"name": "eye_fps_x10", "type": "uint16", "description": "眼部实测帧率 x10 (例如 600 = 60.0 fps)"},
+        {"name": "sd_free_mb", "type": "uint16", "description": "microSD 剩余空间 (MB, 最大 65535)"},
+        {"name": "frames_written", "type": "uint32", "description": "当前场次已落盘眼部帧数"},
+        {"name": "sync_pulse_count", "type": "uint32", "description": "已触发同步脉冲次数"},
+        {"name": "uptime_ms", "type": "uint32", "description": "设备上电运行毫秒数"}
+      ]
+    }
+  },
+  "reserved_phase2_http_api": {
+    "api_prefix": "/api/v1",
+    "note": "一期以 Python CLI 离线科研交付为主，二期扩展本地 Web 看板时复用以下只读/分析契约",
+    "endpoints": [
+      {"method": "GET", "path": "/api/v1/health", "purpose": "服务健康检查与版本"},
+      {"method": "GET", "path": "/api/v1/sessions", "purpose": "列出已分析的 HDF5/JSONL 实验场次"},
+      {"method": "GET", "path": "/api/v1/sessions/{session_id}/metrics", "purpose": "返回该场次四维眼动对比指标"},
+      {"method": "POST", "path": "/api/v1/compare", "purpose": "传入主将与新手场次 ID，返回统计检验与差距画像"},
+      {"method": "GET", "path": "/api/v1/coaching/{player_id}", "purpose": "获取个体诊断报告、训练处方与前/后测趋势"}
+    ]
+  }
+}

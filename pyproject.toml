@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "badtrack"
+version = "0.1.0"
+description = "Low-cost wearable badminton eye-tracking and singles/doubles visual attention comparison framework"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+vision = [
+    "opencv-python-headless>=4.8",
+    "ultralytics>=8.1",
+]
+hdf5 = [
+    "h5py>=3.10",
+]
+dev = [
+    "pytest>=7.4",
+]
+
+[project.scripts]
+badtrack = "badtrack.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["badtrack*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
