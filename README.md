@@ -8,6 +8,8 @@
 
 | 你现在想看什么？ | 直达入口 | 说明 |
 | :--- | :--- | :--- |
+| **新手/文科生从零开始软硬件说明书** | [docs/05_beginner_complete_manual_zh.md](docs/05_beginner_complete_manual_zh.md) | 零电路、零代码、无 3D 打印也能走完的采购、接线体检、Arduino 烧录、Python 运行与实拍 SOP |
+| **三语简易研究计划书（RP）** | [中文](docs/proposals/research_proposal_zh.md) · [English](docs/proposals/research_proposal_en.md) · [日本語](docs/proposals/research_proposal_ja.md) | 面向部活立项、指导教师沟通与发表申报的一页式研究计划书 |
 | **系统架构、算法数学定义与二期预留契约** | [docs/01_architecture_and_research_plan.md](docs/01_architecture_and_research_plan.md) | V0→V1 系统链路、离线解算管线、四维对比算法公式与二期 Web 看板预留接口 |
 | **V0 极低预算 BOM、免 3D 打印改装与红外安全** | [docs/02_v0_hardware_bom_and_safety.md](docs/02_v0_hardware_bom_and_safety.md) | 日元/人民币双币种采购清单、护目镜框免 3D 打印固定指南、850nm IR 人眼安全限流计算 |
 | **单/双打混合实验设计与统计方案** | [docs/03_experiment_protocol_singles_doubles.md](docs/03_experiment_protocol_singles_doubles.md) | Phase 1 受控标定 → Phase 2 单/双打实战、非参数统计检验与 2–4 周前/后测验证模板 |
