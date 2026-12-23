@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040">
+<defs>
+  <pattern id="danger-hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="12" height="12" fill="#FEE2E2" fill-opacity="0.55"/>
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#EF4444" stroke-width="2.6" stroke-opacity="0.45"/>
+  </pattern>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+  </marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/>
+  </marker>
+  <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+  </marker>
+  <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+  </marker>
+
+</defs>
+<rect width="1600" height="1040" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1600" height="86" fill="#F8FAFC"/>
+<rect x="0" y="0" width="10" height="86" fill="#1D4ED8"/>
+<line x1="0" y1="86" x2="1600" y2="86" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="32" y="40" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="25" font-weight="700">BadTrack V0 眼动仪零件安装位置总图（免 3D 打印护目镜改装指导）</text>
+<text x="32" y="68" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="14">照着编号 ① → ⑦ 把每个零件固定在透明护目镜【外侧】· 严禁任何硬物伸入镜片内侧！</text>
+<rect x="1348" y="24" width="224" height="38" rx="19" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.5"/><text x="1460.0" y="48" text-anchor="middle" fill="#1E40AF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">V0 组装图 1 / 3</text>
+<rect x="28" y="104" width="940" height="550" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+<path d="M 28 116 Q 28 104 40 104 L 956 104 Q 968 104 968 116 L 968 142 L 28 142 Z" fill="#F1F5F9"/>
+<rect x="28" y="140" width="940" height="2" fill="#1D4ED8" fill-opacity="0.35"/>
+<text x="44" y="129" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="15.5" font-weight="700">A. 正面装配图（你面对佩戴者看过去，注意镜像左右！）</text>
+<rect x="44" y="152" width="908" height="32" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.2"/><text x="498" y="173" text-anchor="middle" fill="#92400E" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13" font-weight="700">⚠ 左右提醒：本文“右眼”= 佩戴者自己的右眼（当你面对TA时，右眼在画面【左边】！）</text>
+<rect x="128" y="346" width="110" height="30" rx="8" fill="#64748B" stroke="#334155" stroke-width="1.5"/>
+<rect x="742" y="346" width="106" height="30" rx="8" fill="#64748B" stroke="#334155" stroke-width="1.5"/>
+<text x="802" y="396" text-anchor="middle" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12">左侧弹性头带</text>
+<path d="M 232 308 Q 232 288 256 288 L 456 288 Q 490 288 524 288 L 724 288 Q 748 288 748 308 L 748 408 Q 748 446 706 446 L 542 446 Q 518 446 508 416 Q 490 364 472 416 Q 462 446 438 446 L 274 446 Q 232 446 232 408 Z" fill="#E0F2FE" fill-opacity="0.55" stroke="#334155" stroke-width="5"/>
+<rect x="252" y="308" width="194" height="118" rx="34" fill="#F0F9FF" fill-opacity="0.65" stroke="#0284C7" stroke-width="2.2"/>
+<rect x="534" y="308" width="194" height="118" rx="34" fill="#F0F9FF" fill-opacity="0.65" stroke="#0284C7" stroke-width="2.2"/>
+<ellipse cx="352" cy="364" rx="44" ry="22" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.6"/>
+<circle cx="352" cy="364" r="14" fill="#64748B"/>
+<circle cx="352" cy="364" r="7" fill="#0F172A"/>
+<text x="352" y="328" text-anchor="middle" fill="#64748B" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5">佩戴者右眼</text>
+<ellipse cx="628" cy="364" rx="44" ry="22" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.6"/>
+<circle cx="628" cy="364" r="14" fill="#64748B"/>
+<circle cx="628" cy="364" r="7" fill="#0F172A"/>
+<text x="628" y="328" text-anchor="middle" fill="#64748B" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5">佩戴者左眼</text>
+<path d="M 462 396 Q 490 344 518 396" fill="none" stroke="#94A3B8" stroke-width="4" stroke-dasharray="4 3"/>
+<text x="490" y="456" text-anchor="middle" fill="#64748B" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5">鼻托</text>
+<rect x="458" y="218" width="64" height="58" rx="8" fill="#1E293B" stroke="#0F172A" stroke-width="2"/>
+<circle cx="490" cy="247" r="16" fill="#0F172A" stroke="#94A3B8" stroke-width="2.5"/>
+<circle cx="490" cy="247" r="7" fill="#38BDF8"/>
+<circle cx="444" cy="218" r="13.5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="444" y="223" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">1</text>
+<polyline points="522,238 592,238" fill="none" stroke="#1D4ED8" stroke-width="1.8"/>
+<text x="600" y="232" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13" font-weight="700">① 眉心 POV 第一视角相机</text>
+<text x="600" y="250" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5">V0: 第2块 ESP32-S3 或旧手机夹</text>
+<text x="600" y="266" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5">向下微倾约 10°（兼顾网前和对手）</text>
+<circle cx="490" cy="296" r="10" fill="#22C55E" stroke="#15803D" stroke-width="2"/>
+<circle cx="490" cy="296" r="16" fill="#22C55E" fill-opacity="0.22"/>
+<circle cx="520" cy="296" r="11.5" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="520" y="301" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">2</text>
+<polyline points="532,296 752,296" fill="none" stroke="#16A34A" stroke-width="1.6"/>
+<text x="760" y="292" fill="#15803D" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5" font-weight="700">② 同步绿灯 (5mm LED)</text>
+<text x="760" y="310" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11">贴 POV 正下方外侧（接 GPIO5）</text>
+<rect x="122" y="320" width="96" height="68" rx="7" fill="#0F766E" stroke="#115E59" stroke-width="2.2"/>
+<rect x="130" y="330" width="38" height="24" rx="3" fill="#CBD5E1" stroke="#475569" stroke-width="1.2"/>
+<text x="149" y="346" text-anchor="middle" fill="#0F172A" font-family='"DejaVu Sans Mono", "Noto Sans Mono CJK SC", monospace' font-size="9.5" font-weight="700">SD</text>
+<text x="170" y="374" text-anchor="middle" fill="#FFFFFF" font-family='"DejaVu Sans Mono", "Noto Sans Mono CJK SC", monospace' font-size="10.5" font-weight="700">ESP32-S3</text>
+<circle cx="118" cy="314" r="13.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+<text x="118" y="319" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">5</text>
+<polyline points="122,295 122,232 146,232" fill="none" stroke="#0F766E" stroke-width="1.8"/>
+<text x="152" y="226" fill="#0F766E" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13" font-weight="700">⑤ 主板（右镜腿外侧）</text>
+<text x="152" y="244" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5">SD 卡槽朝后方便拔插</text>
+<text x="152" y="260" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5">用魔术贴/扎带绑紧防晃</text>
+<circle cx="206" cy="336" r="8" fill="#F97316" stroke="#C2410C" stroke-width="2"/>
+<circle cx="224" cy="304" r="11.5" fill="#EA580C" stroke="#FFFFFF" stroke-width="2"/>
+<text x="224" y="309" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">6</text>
+<line x1="212" y1="329" x2="220" y2="314" stroke="#EA580C" stroke-width="1.6"/>
+<text x="48" y="422" fill="#C2410C" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12" font-weight="700">⑥ 按键 (GPIO6)</text>
+<text x="48" y="439" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11">短按闪灯 / 长按1.5s录卡</text>
+<polyline points="130,418 164,418 198,342" fill="none" stroke="#EA580C" stroke-width="1.3" stroke-dasharray="3 2"/>
+<path d="M 178 388 Q 178 462 248 466 L 316 466" fill="none" stroke="#7C3AED" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M 178 388 Q 178 462 248 466 L 316 466" fill="none" stroke="#EDE9FE" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="150" y="486" text-anchor="middle" fill="#6D28D9" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="700">75mm 镜头软排线</text>
+<text x="150" y="502" text-anchor="middle" fill="#6D28D9" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="10.5">沿外侧下缘平贴，留弧度勿死折!</text>
+<rect x="256" y="432" width="12" height="22" rx="2" fill="#0F172A"/>
+<rect x="282" y="434" width="12" height="20" rx="2" fill="#0F172A"/>
+<path d="M 262 448 L 262 478 Q 262 490 278 490 L 352 490 L 352 476" fill="none" stroke="#1E293B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 262 448 L 262 478 Q 262 490 278 490 L 352 490 L 352 476" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 5"/>
+<circle cx="250" cy="520" r="13.5" fill="#334155" stroke="#FFFFFF" stroke-width="2"/>
+<text x="250" y="525" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">3</text>
+<line x1="258" y1="508" x2="275" y2="492" stroke="#334155" stroke-width="1.6"/>
+<text x="48" y="562" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5" font-weight="700">③ 1.5mm 软铝丝支臂（7cm）</text>
+<text x="48" y="580" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5">套黑色热缩管防反光，用2根小扎带</text>
+<text x="48" y="596" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5">绑在右眼框【下边缘外侧】，弯成L形</text>
+<polyline points="240,545 248,534" fill="none" stroke="#334155" stroke-width="1.4"/>
+<rect x="316" y="446" width="72" height="36" rx="6" fill="#1E293B" stroke="#0F172A" stroke-width="2"/>
+<circle cx="352" cy="464" r="11" fill="#7F1D1D" stroke="#FCA5A5" stroke-width="1.8"/>
+<circle cx="330" cy="464" r="5" fill="#A855F7" stroke="#E9D5FF" stroke-width="1.2"/>
+<circle cx="374" cy="464" r="5" fill="#A855F7" stroke="#E9D5FF" stroke-width="1.2"/>
+<circle cx="405" cy="486" r="13.5" fill="#9333EA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="405" y="491" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">4</text>
+<polyline points="419,486 490,486 490,546 534,546" fill="none" stroke="#9333EA" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arrow-slate)"/>
+<text x="462" y="528" fill="#7E22CE" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="700">放大详图</text>
+<rect x="542" y="472" width="406" height="164" rx="10" fill="#FAF5FF" stroke="#9333EA" stroke-width="1.8"/>
+<text x="558" y="496" fill="#581C87" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">④ 镜头前端放大详图（正视镜头方向）</text>
+<rect x="598" y="528" width="160" height="64" rx="10" fill="#1E293B" stroke="#0F172A" stroke-width="2"/>
+<circle cx="678" cy="560" r="22" fill="#450A0A" stroke="#F87171" stroke-width="3.5"/>
+<circle cx="678" cy="560" r="13" fill="#0F172A" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="624" cy="560" r="9.5" fill="#9333EA" stroke="#E9D5FF" stroke-width="2"/>
+<circle cx="732" cy="560" r="9.5" fill="#9333EA" stroke="#E9D5FF" stroke-width="2"/>
+<text x="624" y="522" text-anchor="middle" fill="#7E22CE" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="10.5" font-weight="700">IR #1</text>
+<text x="732" y="522" text-anchor="middle" fill="#7E22CE" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="10.5" font-weight="700">IR #2</text>
+<line x1="624" y1="608" x2="678" y2="608" stroke="#6B21A8" stroke-width="1.5" marker-start="url(#arrow-slate)" marker-end="url(#arrow-slate)"/>
+<line x1="678" y1="608" x2="732" y2="608" stroke="#6B21A8" stroke-width="1.5" marker-start="url(#arrow-slate)" marker-end="url(#arrow-slate)"/>
+<text x="651" y="625" text-anchor="middle" fill="#6B21A8" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11" font-weight="700">8 mm</text>
+<text x="705" y="625" text-anchor="middle" fill="#6B21A8" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11" font-weight="700">8 mm</text>
+<text x="774" y="534" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="700">中间：OV2640无IR镜头</text>
+<text x="774" y="553" fill="#B91C1C" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11">红圈：850nm 窄带滤光片</text>
+<text x="774" y="569" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="10.5">(黑胶带只沾边缘勿遮孔)</text>
+<text x="774" y="591" fill="#7E22CE" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11" font-weight="700">两侧：3mm 850nm IR LED</text>
+<text x="774" y="608" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="10.5">(略微向中间倾对准右眼)</text>
+<rect x="988" y="104" width="584" height="326" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+<path d="M 988 116 Q 988 104 1000 104 L 1560 104 Q 1572 104 1572 116 L 1572 142 L 988 142 Z" fill="#F1F5F9"/>
+<rect x="988" y="140" width="584" height="2" fill="#DC2626" fill-opacity="0.35"/>
+<text x="1004" y="129" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="15.5" font-weight="700">B. 右眼侧面安全剖面图（严禁零件伸入镜片内侧！）</text>
+<path d="M 1032 162 Q 1085 166 1096 205 Q 1106 238 1104 282 Q 1106 312 1088 338 Q 1068 366 1042 384" fill="#F8FAFC" stroke="#64748B" stroke-width="2.5"/>
+<text x="1032" y="218" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12">额头</text>
+<text x="1028" y="346" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12">脸颊</text>
+<circle cx="1104" cy="260" r="30" fill="#FFFFFF" stroke="#475569" stroke-width="2.2"/>
+<ellipse cx="1132" cy="260" rx="6" ry="13" fill="#0F172A"/>
+<text x="1072" y="264" text-anchor="end" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12" font-weight="700">眼球</text>
+<rect x="1142" y="182" width="68" height="156" rx="4" fill="url(#danger-hatch)" stroke="#DC2626" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="1126" y="150" width="204" height="28" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.4"/>
+<text x="1228" y="169" text-anchor="middle" fill="#B91C1C" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12" font-weight="700">❌ 内侧禁区：严禁伸入任何硬物</text>
+<path d="M 1212 184 Q 1226 260 1212 338" fill="none" stroke="#0284C7" stroke-width="8" stroke-linecap="round"/>
+<path d="M 1212 184 Q 1226 260 1212 338" fill="none" stroke="#BAE6FD" stroke-width="3"/>
+<text x="1234" y="280" fill="#0369A1" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="700">透明护目</text>
+<text x="1234" y="296" fill="#0369A1" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="700">镜片保护</text>
+<line x1="1140" y1="256" x2="1518" y2="210" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#arrow-green)"/>
+<text x="1340" y="198" fill="#15803D" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12" font-weight="700">✅ 仰头高远球/杀球视野完全无遮挡</text>
+<path d="M 1214 338 L 1214 358 L 1318 358 L 1318 342" fill="none" stroke="#1E293B" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(1318,334) rotate(-32)">
+<rect x="-18" y="-12" width="36" height="24" rx="4" fill="#1E293B" stroke="#0F172A" stroke-width="1.5"/>
+<circle cx="-18" cy="0" r="6" fill="#DC2626"/>
+</g>
+<line x1="1300" y1="324" x2="1136" y2="262" stroke="#9333EA" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#arrow-red)"/>
+<text x="1350" y="328" fill="#7E22CE" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12" font-weight="700">④ 眼动镜头</text>
+<text x="1350" y="346" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5">仰角 25°–35° 对准瞳孔</text>
+<text x="1350" y="362" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5">只允许固定在镜片【外侧】</text>
+<line x1="1132" y1="398" x2="1318" y2="398" stroke="#1D4ED8" stroke-width="1.8" marker-start="url(#arrow-blue)" marker-end="url(#arrow-blue)"/>
+<rect x="1175" y="387" width="102" height="22" fill="#FFFFFF"/>
+<text x="1226" y="402" text-anchor="middle" fill="#1E40AF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12" font-weight="700">25–35 mm</text>
+<line x1="1142" y1="346" x2="1210" y2="346" stroke="#DC2626" stroke-width="1.3" marker-start="url(#arrow-red)" marker-end="url(#arrow-red)"/>
+<text x="1176" y="362" text-anchor="middle" fill="#B91C1C" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="10.5" font-weight="700">~18 mm</text>
+<rect x="988" y="444" width="584" height="210" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+<path d="M 988 456 Q 988 444 1000 444 L 1560 444 Q 1572 444 1572 456 L 1572 482 L 988 482 Z" fill="#F1F5F9"/>
+<rect x="988" y="480" width="584" height="2" fill="#D97706" fill-opacity="0.35"/>
+<text x="1004" y="469" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="15.5" font-weight="700">C. 俯视图：后脑电池配重（打球不下滑的秘诀！）</text>
+<ellipse cx="1228" cy="560" rx="84" ry="58" fill="none" stroke="#64748B" stroke-width="9"/>
+<ellipse cx="1228" cy="560" rx="64" ry="48" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/>
+<text x="1228" y="564" text-anchor="middle" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5" font-weight="700">头顶俯视</text>
+<rect x="1166" y="608" width="124" height="14" rx="5" fill="#BAE6FD" stroke="#0284C7" stroke-width="2"/>
+<rect x="1216" y="618" width="24" height="14" rx="3" fill="#1E293B"/>
+<text x="1228" y="646" text-anchor="middle" fill="#0369A1" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="700">前方（脸朝下 · ① POV 相机）</text>
+<rect x="1128" y="556" width="20" height="44" rx="4" fill="#0F766E" stroke="#115E59" stroke-width="1.8"/>
+<circle cx="1112" cy="578" r="11" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1112" y="583" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">5</text>
+<path d="M 1138 556 Q 1144 504 1184 502" fill="none" stroke="#DC2626" stroke-width="2.4"/>
+<path d="M 1142 556 Q 1148 509 1184 507" fill="none" stroke="#0F172A" stroke-width="2"/>
+<rect x="1184" y="490" width="88" height="28" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="2.2"/>
+<text x="1228" y="509" text-anchor="middle" fill="#92400E" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11" font-weight="700">3.7V 锂电池</text>
+<circle cx="1168" cy="504" r="11.5" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1168" y="509" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">7</text>
+<text x="1340" y="514" fill="#92400E" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13" font-weight="700">⑦ 后脑锂电池 + 拨动总开关</text>
+<text x="1340" y="535" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5">• 用魔术贴固定在头带正后方</text>
+<text x="1340" y="555" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5">• 抵消前方镜头重量，前后平衡</text>
+<text x="1340" y="575" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5">• 红黑线沿头带贴平拉到右镜腿</text>
+<text x="1340" y="598" fill="#15803D" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="700">✅ 急停起跳杀球不再往下掉！</text>
+<rect x="28" y="672" width="1544" height="340" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+<path d="M 28 684 Q 28 672 40 672 L 1560 672 Q 1572 672 1572 684 L 1572 710 L 28 710 Z" fill="#F1F5F9"/>
+<rect x="28" y="708" width="1544" height="2" fill="#334155" fill-opacity="0.35"/>
+<text x="44" y="697" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="15.5" font-weight="700">D. 零件编号对照与固定耗材清单（拿到零件后按 ① → ⑦ 逐项打勾安装）</text>
+<rect x="48" y="724" width="1504" height="32" fill="#E2E8F0"/>
+<text x="60" y="745" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13" font-weight="700">编号</text>
+<text x="132" y="745" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13" font-weight="700">实物零件名称</text>
+<text x="422" y="745" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13" font-weight="700">精确安装位置</text>
+<text x="922" y="745" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13" font-weight="700">固定方式与避坑提示</text>
+<rect x="48" y="756" width="1504" height="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+<circle cx="78" cy="773" r="11" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="78" y="778" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">1</text>
+<text x="132" y="778" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5" font-weight="700">POV 第一视角相机（第2块S3或旧手机）</text>
+<text x="422" y="778" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">护目镜眉心正中外侧（鼻梁上方）</text>
+<text x="922" y="778" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12">魔术贴 / 小扎带固定；镜头略向下倾约 10°，确保网前与对手同时入镜</text>
+<rect x="48" y="790" width="1504" height="34" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
+<circle cx="78" cy="807" r="11" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="78" y="812" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">2</text>
+<text x="132" y="812" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5" font-weight="700">5mm 高亮绿色同步 LED（串 220Ω 电阻）</text>
+<text x="422" y="812" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">紧贴 ① 号 POV 相机正下方外侧</text>
+<text x="922" y="812" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12">热熔胶点固；让场边第三视角能看清闪光，并让微弱散光进入 POV 角落</text>
+<rect x="48" y="824" width="1504" height="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+<circle cx="78" cy="841" r="11" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="78" y="846" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">3</text>
+<text x="132" y="846" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5" font-weight="700">1.5mm 软铝定型丝（约 7 cm）</text>
+<text x="422" y="846" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">佩戴者右眼框下边缘外侧 → 弯 L 形外探</text>
+<text x="922" y="846" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12">先套黑色热缩管防反光刮脸；用 2 根小扎带 + 泡棉胶绑死，严禁穿过镜片内侧</text>
+<rect x="48" y="858" width="1504" height="34" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
+<circle cx="78" cy="875" r="11" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="78" y="880" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">4</text>
+<text x="132" y="880" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5" font-weight="700">OV2640 无IR镜头 + 850nm滤片 + 2颗IR灯</text>
+<text x="422" y="880" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">③ 号铝丝 L 形末端（距眼球 25–35 mm）</text>
+<text x="922" y="880" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12">黑胶带仅贴滤片边缘勿挡圆孔；2颗红外灯分居左右 ±8mm，仰角 25°–35° 对准瞳孔</text>
+<rect x="48" y="892" width="1504" height="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+<circle cx="78" cy="909" r="11" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+<text x="78" y="914" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">5</text>
+<text x="132" y="914" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5" font-weight="700">ESP32-S3-CAM 主板（如 XIAO Sense）</text>
+<text x="422" y="914" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">佩戴者右侧镜腿外侧中段</text>
+<text x="922" y="914" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12">SD 卡槽朝后方便拔插；75mm 排线沿镜框外下缘平贴走线，留弯弧禁止死折</text>
+<rect x="48" y="926" width="1504" height="34" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
+<circle cx="78" cy="943" r="11" fill="#EA580C" stroke="#FFFFFF" stroke-width="2"/>
+<text x="78" y="948" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">6</text>
+<text x="132" y="948" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5" font-weight="700">6×6 轻触操作按键（接 GPIO6 / D5）</text>
+<text x="422" y="948" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">右侧镜腿外侧前端易摸到位置</text>
+<text x="922" y="948" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12">泡棉胶/热熔胶固定；短按 1 下 = 闪同步绿灯，长按 1.5 秒 = 开/停录卡</text>
+<rect x="48" y="960" width="1504" height="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+<circle cx="78" cy="977" r="11" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+<text x="78" y="982" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">7</text>
+<text x="132" y="982" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5" font-weight="700">3.7V 500mAh 带保护板锂电池 + 小开关</text>
+<text x="422" y="982" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">弹性防滑头带正后方（后脑配重）</text>
+<text x="922" y="982" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12">魔术贴固定；⚠️ 上脸佩戴前务必拔掉一切 USB 线，只能用电池单独供电！</text>
+</svg>

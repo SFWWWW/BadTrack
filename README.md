@@ -19,13 +19,16 @@
 
 ---
 
-## 🎨 BadTrack 产品与系统概念图
+## 🛠️ BadTrack V0 组装与实拍指导示意图
 
-![BadTrack 低成本可穿戴羽毛球眼动护目镜工业概念渲染图](docs/assets/badtrack_v1_product_render.jpg)
+![BadTrack V0 眼动仪零件安装位置总图](docs/assets/badtrack_v0_goggle_placement.png)
+*无损矢量原图：[badtrack_v0_goggle_placement.svg](docs/assets/badtrack_v0_goggle_placement.svg)（正面镜像提醒 + 右眼侧面安全禁区 + 后脑配重俯视 + ①–⑦ 耗材对照表）*
 
-![BadTrack 硬件外置安全架构与单/双打四维对比概念总览图](docs/assets/badtrack_concept_overview.png)
+![BadTrack V0 零基础实物级接线图与万用表安全体检](docs/assets/badtrack_v0_wiring_and_safety.png)
+*无损矢量原图：[badtrack_v0_wiring_and_safety.svg](docs/assets/badtrack_v0_wiring_and_safety.svg)（零件正负极速查 + `XIAO ESP32S3 Sense` 零交叉接线 + 直流 20V 档测电流体检）*
 
-![BadTrack 真实球场多机位同步采集与离线分析生态概念图](docs/assets/badtrack_court_ecosystem.jpg)
+![BadTrack 球场实拍机位布置、9 点标定位置与 30 分钟实操流程](docs/assets/badtrack_v0_court_setup_and_steps.png)
+*无损矢量原图：[badtrack_v0_court_setup_and_steps.svg](docs/assets/badtrack_v0_court_setup_and_steps.svg)（5–10 m 真实标定距离防视差 + `A–D` 独立验证点 + 5 步卡片清单）*
 
 ---
 

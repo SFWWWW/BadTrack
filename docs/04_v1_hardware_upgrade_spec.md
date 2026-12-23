@@ -24,7 +24,7 @@
 | **850nm IR LED PWM** | `GPIO4` | 经 `1 kΩ` 驱动 `AO3400` N-MOS + `100 kΩ` 下拉；每路串联 `120 Ω 0805` 限流电阻 + 预留 `0 Ω` 电流测试点 |
 | **外侧同步脉冲 LED** | `GPIO5` | 串联 `220 Ω` 驱动前额高亮绿/白 0805 LED（外接短排线至眉心同步灯座） |
 | **机身功能/同步按键** | `GPIO6` | 内部上拉 + 硬件 `100 nF` RC 消抖（短按触发同步脉冲，长按 2s 切换 Wi-Fi 预览 / SD 录制） |
-| **外部硬件同步触发口** | `GPIO7` | 预留 2-pin JST-SH，可选对接 V0 第二块 ESP32-S3-CAM 或外部光电同步器 |
+| **外部硬件同步触发口** | `GPIO44` (`XIAO D7`) | 预留 2-pin JST-SH，可选对接 V0 第二块 ESP32-S3-CAM 或外部光电同步器（避开 XIAO Sense microSD SPI 占用的 `GPIO7/8/9`） |
 | **头部 `ICM-42688-P` IMU (SPI)** | `GPIO10(CS) / GPIO11(MOSI) / GPIO12(SCK) / GPIO13(MISO) / GPIO14(INT)` | 独立高速 SPI，200 Hz 采样直接打包写入 microSD 与 `BadBus v1` (`EYETRACK_BATCH`) |
 | **电池电压监测** | `GPIO1 (ADC1_CH0)` | `100 kΩ / 100 kΩ` 分压 + `100 nF` 滤波，实时上报 `battery_mv` |
 | **充电互锁检测** | `GPIO2` | 经分压检测 USB VBUS；检测到充电插拔时固件自动置位 `CHARGING_LOCK_ACTIVE` 并强制关闭 IR LED |

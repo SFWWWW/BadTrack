@@ -31,7 +31,7 @@ static const uint8_t DEVICE_ID = 1;
 static const int PIN_IR_PWM       = 4;  // 850nm IR LED N-MOS gate (1k series + 100k pulldown)
 static const int PIN_SYNC_LED     = 5;  // External high-brightness green/white sync LED (220R)
 static const int PIN_MODE_BTN     = 6;  // Short press: sync pulse; Long press (>=1.5s): toggle mode
-static const int PIN_EXT_TRIG_OUT = 7;  // Optional wired trigger to V0 2nd ESP32-S3 POV camera
+static const int PIN_EXT_TRIG_OUT = 44; // XIAO D7; GPIO7/8/9 (D8/D9/D10) reserved for microSD SPI on XIAO Sense
 static const int PIN_VBAT_ADC     = 1;  // Battery divider ADC
 static const int PIN_VBUS_LOCK    = 2;  // High when USB charger connected -> safety interlock
 static const int PIN_SD_CS        = 21; // Default XIAO ESP32S3 Sense SD CS pin

@@ -51,6 +51,8 @@
 
 ### 2.2 电路接线图（V0 面包板/洞洞板飞线版）
 
+![BadTrack V0 零基础实物级接线图与万用表安全体检](assets/badtrack_v0_wiring_and_safety.png)
+
 ```text
 3.3V ──┬── [120 Ω] ──►| (850nm IR LED #1) ──┐
        └── [120 Ω] ──►| (850nm IR LED #2) ──┴── Drain [AO3400 / 2N7002 N-MOS] Source ── GND
@@ -60,7 +62,7 @@ ESP32-S3 GPIO4 (LEDC PWM, 硬上限 <=35%) ──[1kΩ]───┘
 
 ESP32-S3 GPIO5 (同步脉冲灯) ── [220 Ω] ──►| (外侧高亮绿/白 LED) ── GND
 ESP32-S3 GPIO6 (机身同步/启停按键) ── 轻触开关 ── GND (内部上拉)
-ESP32-S3 GPIO7 (可选: 双 ESP32 硬件同步脉冲输出至 POV 板)
+ESP32-S3 GPIO44 / XIAO D7 (可选: 双 ESP32 硬件同步脉冲输出至 POV 板；注意 GPIO7/8/9 留给 microSD 卡 SPI，切勿占用)
 ```
 
 > **安全体检必做项**：上电后务必先用万用表测限流电阻两端压降确认 $I_{\text{peak}} \le 18\text{ mA}$，再用手机后置摄像头（部分手机对 850nm 有微弱紫红感光）确认红外 LED 正常发光且完全不烫手，方可佩戴。
@@ -68,6 +70,8 @@ ESP32-S3 GPIO7 (可选: 双 ESP32 硬件同步脉冲输出至 POV 板)
 ---
 
 ## 三、V0 免 3D 打印护目镜框改装步骤
+
+![BadTrack V0 眼动仪零件安装位置总图](assets/badtrack_v0_goggle_placement.png)
 
 无需 3D 打印机，用常见手工材料即可完成高稳定性 V0 原型：
 

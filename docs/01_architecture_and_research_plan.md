@@ -4,9 +4,9 @@
 
 BadTrack 采用**“低成本硬件采集 + 全离线科研解算”**架构，确保佩戴端极致轻量化与零丢帧，同时把高算力计算机视觉与信息论对比算法留在电脑端运行，并允许 V0 极低预算硬件向 V1 实战硬件平滑升级而**无需修改任何分析算法代码**。
 
-![BadTrack 硬件与单/双打对比概念总览](assets/badtrack_concept_overview.png)
+![BadTrack V0 眼动仪零件安装位置总图](assets/badtrack_v0_goggle_placement.png)
 
-![BadTrack 真实球场采集与分析生态](assets/badtrack_court_ecosystem.jpg)
+![BadTrack 球场实拍机位布置与 9 点标定流程](assets/badtrack_v0_court_setup_and_steps.png)
 
 ```mermaid
 flowchart TB

@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940">
+<defs>
+  <pattern id="danger-hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="12" height="12" fill="#FEE2E2" fill-opacity="0.55"/>
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#EF4444" stroke-width="2.6" stroke-opacity="0.45"/>
+  </pattern>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+  </marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/>
+  </marker>
+  <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+  </marker>
+  <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+  </marker>
+
+</defs>
+<rect width="1600" height="940" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1600" height="86" fill="#F8FAFC"/>
+<rect x="0" y="0" width="10" height="86" fill="#1D4ED8"/>
+<line x1="0" y1="86" x2="1600" y2="86" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="32" y="40" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="25" font-weight="700">BadTrack 球场实拍机位布置、9 点标定位置与 30 分钟实操流程</text>
+<text x="32" y="68" fill="#475569" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="14">在真实球场距离（5–10 m）标定避免近距视差 · 每局间盯 ② 网带中心 1 秒 + 短按 GPIO6 闪灯消除打球微漂移</text>
+<rect x="1316" y="24" width="256" height="38" rx="19" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.5"/><text x="1444.0" y="48" text-anchor="middle" fill="#1E40AF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">实拍 SOP 图 3 / 3</text>
+<rect x="28" y="104" width="880" height="808" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+<path d="M 28 116 Q 28 104 40 104 L 896 104 Q 908 104 908 116 L 908 142 L 28 142 Z" fill="#F1F5F9"/>
+<rect x="28" y="140" width="880" height="2" fill="#15803D" fill-opacity="0.35"/>
+<text x="44" y="129" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="15.5" font-weight="700">A. 球场机位布置与 9 点标定 + 4 点独立验证俯视图</text>
+<rect x="112" y="182" width="752" height="388" rx="8" fill="#166534"/>
+<rect x="136" y="206" width="704" height="340" fill="#15803D" stroke="#FFFFFF" stroke-width="3.2"/>
+<line x1="136" y1="231.5" x2="840" y2="231.5" stroke="#FFFFFF" stroke-width="2.2"/>
+<line x1="136" y1="520.5" x2="840" y2="520.5" stroke="#FFFFFF" stroke-width="2.2"/>
+<line x1="176" y1="206" x2="176" y2="546" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="800" y1="206" x2="800" y2="546" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="384.0" y1="206" x2="384.0" y2="546" stroke="#FFFFFF" stroke-width="2.2"/>
+<line x1="592.0" y1="206" x2="592.0" y2="546" stroke="#FFFFFF" stroke-width="2.2"/>
+<line x1="136" y1="376.0" x2="384.0" y2="376.0" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="592.0" y1="376.0" x2="840" y2="376.0" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="488.0" y1="190" x2="488.0" y2="562" stroke="#FDE047" stroke-width="5"/>
+<rect x="456.0" y="162" width="64" height="22" rx="4" fill="#FDE047"/>
+<text x="488.0" y="177" text-anchor="middle" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="700">球 网</text>
+<text x="312.0" y="176" text-anchor="middle" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">己方半场（佩戴者所在侧）</text>
+<text x="664.0" y="176" text-anchor="middle" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">对方半场（贴 9 个标定贴纸）</text>
+<polygon points="82,376.0 840,214 840,538" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="58" y="354.0" width="26" height="44" rx="5" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5"/>
+<circle cx="84" cy="376.0" r="4" fill="#38BDF8"/>
+<text x="72" y="330.0" text-anchor="middle" fill="#0369A1" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12" font-weight="700">第三视角</text>
+<text x="72" y="346.0" text-anchor="middle" fill="#0369A1" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11" font-weight="700">手机+三脚架</text>
+<text x="72" y="416.0" text-anchor="middle" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="10.5">1080p60</text>
+<text x="72" y="430.0" text-anchor="middle" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="10.5">架高 ~1.6m</text>
+<line x1="84" y1="584" x2="136" y2="584" stroke="#0369A1" stroke-width="1.6" marker-start="url(#arrow-blue)" marker-end="url(#arrow-blue)"/>
+<text x="110.0" y="602" text-anchor="middle" fill="#0369A1" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11" font-weight="700">1.5–2 m</text>
+<circle cx="312" cy="376.0" r="21" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="3"/>
+<polygon points="336,368.0 350,376.0 336,384.0" fill="#FDE047"/>
+<text x="312" y="381.0" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12" font-weight="700">受试</text>
+<text x="312" y="416.0" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="700">佩戴者标定站位</text>
+<circle cx="500.0" cy="239.5" r="13.5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="500.0" y="244.5" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">1</text>
+<circle cx="500.0" cy="376.0" r="20" fill="none" stroke="#FDE047" stroke-width="3.5"/>
+<circle cx="500.0" cy="376.0" r="13.5" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+<text x="500.0" y="381.0" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">2</text>
+<circle cx="500.0" cy="512.5" r="13.5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="500.0" y="517.5" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">3</text>
+<circle cx="592.0" cy="239.5" r="13.5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="592.0" y="244.5" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">4</text>
+<circle cx="592.0" cy="376.0" r="13.5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="592.0" y="381.0" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">5</text>
+<circle cx="592.0" cy="512.5" r="13.5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="592.0" y="517.5" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">6</text>
+<circle cx="828" cy="239.5" r="13.5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="828" y="244.5" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">7</text>
+<circle cx="828" cy="376.0" r="13.5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="828" y="381.0" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">8</text>
+<circle cx="828" cy="512.5" r="13.5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="828" y="517.5" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">9</text>
+<polygon points="546.0,292.75 561.0,307.75 546.0,322.75 531.0,307.75" fill="#F97316" stroke="#FFFFFF" stroke-width="2"/>
+<text x="546.0" y="312.25" text-anchor="middle" fill="#FFFFFF" font-family='"DejaVu Sans Mono", "Noto Sans Mono CJK SC", monospace' font-size="12" font-weight="700">A</text>
+<polygon points="546.0,429.25 561.0,444.25 546.0,459.25 531.0,444.25" fill="#F97316" stroke="#FFFFFF" stroke-width="2"/>
+<text x="546.0" y="448.75" text-anchor="middle" fill="#FFFFFF" font-family='"DejaVu Sans Mono", "Noto Sans Mono CJK SC", monospace' font-size="12" font-weight="700">B</text>
+<polygon points="710.0,292.75 725.0,307.75 710.0,322.75 695.0,307.75" fill="#F97316" stroke="#FFFFFF" stroke-width="2"/>
+<text x="710.0" y="312.25" text-anchor="middle" fill="#FFFFFF" font-family='"DejaVu Sans Mono", "Noto Sans Mono CJK SC", monospace' font-size="12" font-weight="700">C</text>
+<polygon points="710.0,429.25 725.0,444.25 710.0,459.25 695.0,444.25" fill="#F97316" stroke="#FFFFFF" stroke-width="2"/>
+<text x="710.0" y="448.75" text-anchor="middle" fill="#FFFFFF" font-family='"DejaVu Sans Mono", "Noto Sans Mono CJK SC", monospace' font-size="12" font-weight="700">D</text>
+<line x1="312" y1="584" x2="828" y2="584" stroke="#15803D" stroke-width="2" marker-start="url(#arrow-green)" marker-end="url(#arrow-green)"/>
+<rect x="448.0" y="572" width="244" height="24" fill="#FFFFFF"/>
+<text x="570.0" y="588" text-anchor="middle" fill="#166534" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5" font-weight="700">真实标定距离约 5–10 m</text>
+<rect x="48" y="618" width="840" height="86" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+<circle cx="78" cy="646" r="11" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="78" y="651" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">1</text>
+<text x="98" y="651" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5" font-weight="700">①–⑨ 荧光便利贴标定点（共 9 个，各盯 1.5 秒）</text>
+<circle cx="482" cy="646" r="14" fill="none" stroke="#FDE047" stroke-width="3"/>
+<circle cx="482" cy="646" r="10" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+<text x="482" y="651" text-anchor="middle" fill="#FFFFFF" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700">2</text>
+<text x="504" y="651" fill="#92400E" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5" font-weight="700">② 网带正中 = 局间 1 秒复核点（消漂移）</text>
+<polygon points="78,672 90,684 78,696 66,684" fill="#F97316" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="78" y="688" text-anchor="middle" fill="#FFFFFF" font-family='"DejaVu Sans Mono", "Noto Sans Mono CJK SC", monospace' font-size="9.5" font-weight="700">A</text>
+<text x="98" y="688" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5" font-weight="700">A–D 独立验证点（不参与拟合，专门验误差）</text>
+<rect x="472" y="674" width="20" height="20" rx="4" fill="#0F172A" stroke="#38BDF8" stroke-width="1.6"/>
+<text x="504" y="688" fill="#0369A1" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5" font-weight="700">场边第三视角手机（同时拍到绿灯+对手击球）</text>
+<rect x="48" y="722" width="840" height="168" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+<text x="68" y="752" fill="#991B1B" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="15" font-weight="700">❌ 常见致命错误：禁止在 1 米内拿纸板 / 手机屏幕近距标定！</text>
+<text x="68" y="780" fill="#7F1D1D" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">原因：第一视角相机在眉心上方（离眼球约 3.5 cm），距离越近，相机画面和人眼视角的夹角（视差）越大。</text>
+<rect x="68" y="798" width="386" height="72" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.3"/>
+<text x="84" y="822" fill="#991B1B" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13" font-weight="700">❌ 错误做法：距墙 50 cm 标定</text>
+<text x="84" y="846" fill="#7F1D1D" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12">视差角高达 ≈ 4.0° → 球场远看全偏！</text>
+<rect x="478" y="798" width="390" height="72" rx="7" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.3"/>
+<text x="494" y="822" fill="#166534" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="13" font-weight="700">✅ 正确做法：对场 5–10 m 标定</text>
+<text x="494" y="846" fill="#15803D" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12">残余视差仅 ≤ 0.17°–0.67° → 目标误差 ≤ 2.0°！</text>
+<rect x="928" y="104" width="644" height="808" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+<path d="M 928 116 Q 928 104 940 104 L 1560 104 Q 1572 104 1572 116 L 1572 142 L 928 142 Z" fill="#F1F5F9"/>
+<rect x="928" y="140" width="644" height="2" fill="#1D4ED8" fill-opacity="0.35"/>
+<text x="944" y="129" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="15.5" font-weight="700">B. 球场 30 分钟实拍 5 步卡片清单（打勾即走）</text>
+<rect x="948" y="160" width="604" height="134" rx="10" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.9"/>
+<rect x="948" y="160" width="78" height="134" rx="10" fill="#E0F2FE"/>
+<rect x="1016" y="160" width="10" height="134" fill="#E0F2FE"/>
+<text x="987" y="218" text-anchor="middle" fill="#0369A1" font-family='"DejaVu Sans Mono", "Noto Sans Mono CJK SC", monospace' font-size="26" font-weight="700">01</text>
+<text x="987" y="246" text-anchor="middle" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11" font-weight="700">0–5 min</text>
+<text x="1040" y="190" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="15.5" font-weight="700">摆机位 + 贴标定贴纸</text>
+<line x1="1040" y1="200" x2="1536" y2="200" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="1040" y="226" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">• 己方底线后 1.5–2 m 正中架三脚架手机，开 1080p 60fps；</text>
+<text x="1040" y="250" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">• 对场球网/前发球线/底线贴 ①–⑨ 荧光便利贴，空档贴 A–D；</text>
+<text x="1040" y="274" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">• 确认第三视角能同时拍清对面球员和佩戴者额头绿灯。</text>
+<rect x="948" y="310" width="604" height="134" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.9"/>
+<rect x="948" y="310" width="78" height="134" rx="10" fill="#CCFBF1"/>
+<rect x="1016" y="310" width="10" height="134" fill="#CCFBF1"/>
+<text x="987" y="368" text-anchor="middle" fill="#0F766E" font-family='"DejaVu Sans Mono", "Noto Sans Mono CJK SC", monospace' font-size="26" font-weight="700">02</text>
+<text x="987" y="396" text-anchor="middle" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11" font-weight="700">5–8 min</text>
+<text x="1040" y="340" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="15.5" font-weight="700">安全佩戴 + 浏览器调焦</text>
+<line x1="1040" y1="350" x2="1536" y2="350" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="1040" y="376" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">• 确认已拔 USB、纯锂电池供电、镜片内侧无任何硬物；</text>
+<text x="1040" y="400" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">• 手机/笔记本连 2.4G 热点，开 http://&lt;IP&gt;:81/ 微调铝丝；</text>
+<text x="1040" y="424" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">• 确认上/中/下看黑瞳都不裁边；原地轻跳 3 下不下滑。</text>
+<rect x="948" y="460" width="604" height="134" rx="10" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.9"/>
+<rect x="948" y="460" width="78" height="134" rx="10" fill="#DBEAFE"/>
+<rect x="1016" y="460" width="10" height="134" fill="#DBEAFE"/>
+<text x="987" y="518" text-anchor="middle" fill="#1D4ED8" font-family='"DejaVu Sans Mono", "Noto Sans Mono CJK SC", monospace' font-size="26" font-weight="700">03</text>
+<text x="987" y="546" text-anchor="middle" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11" font-weight="700">8–10 min</text>
+<text x="1040" y="490" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="15.5" font-weight="700">开录 + 同步闪灯 + 9 点标定</text>
+<line x1="1040" y1="500" x2="1536" y2="500" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="1040" y="526" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">• 长按机身按键 GPIO6 (D5) 1.5 秒 → 绿灯自动闪 1 次并录卡；</text>
+<text x="1040" y="550" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">• 同时开启 POV 相机和第三视角手机录像；</text>
+<text x="1040" y="574" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">• 助手喊号“1…9、A…D”，佩戴者头少动依次各盯 1.5 秒。</text>
+<rect x="948" y="610" width="604" height="134" rx="10" fill="#FFFFFF" stroke="#7E22CE" stroke-width="1.9"/>
+<rect x="948" y="610" width="78" height="134" rx="10" fill="#F3E8FF"/>
+<rect x="1016" y="610" width="10" height="134" fill="#F3E8FF"/>
+<text x="987" y="668" text-anchor="middle" fill="#7E22CE" font-family='"DejaVu Sans Mono", "Noto Sans Mono CJK SC", monospace' font-size="26" font-weight="700">04</text>
+<text x="987" y="696" text-anchor="middle" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11" font-weight="700">10–26 min</text>
+<text x="1040" y="640" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="15.5" font-weight="700">单/双打实战 + 局间 1 秒复核</text>
+<line x1="1040" y1="650" x2="1536" y2="650" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="1040" y="676" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">• 先打单打 2 局（有效对手击球 ≥ 30–50 拍），休 2 分钟；</text>
+<text x="1040" y="700" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">• 再打双打 2 局（同样 ≥ 30–50 拍，一半人可反序防疲劳）；</text>
+<text x="1040" y="724" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">• ⚠ 每局开始/结束时盯 ② 网带中 1 秒，并短按 GPIO6 闪灯！</text>
+<rect x="948" y="760" width="604" height="134" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="1.9"/>
+<rect x="948" y="760" width="78" height="134" rx="10" fill="#FEF3C7"/>
+<rect x="1016" y="760" width="10" height="134" fill="#FEF3C7"/>
+<text x="987" y="818" text-anchor="middle" fill="#B45309" font-family='"DejaVu Sans Mono", "Noto Sans Mono CJK SC", monospace' font-size="26" font-weight="700">05</text>
+<text x="987" y="846" text-anchor="middle" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="11" font-weight="700">26–30 min</text>
+<text x="1040" y="790" fill="#0F172A" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="15.5" font-weight="700">安全停录 + 整理数据回家出图</text>
+<line x1="1040" y1="800" x2="1536" y2="800" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="1040" y="826" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">• ⚠ 先长按 GPIO6 1.5 秒停录（闪灯完），再关电池开关！</text>
+<text x="1040" y="850" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">• 拔 SD 卡把 .mjpeg、.csv、POV 和第三视角视频放同一目录；</text>
+<text x="1040" y="874" fill="#334155" font-family='"Noto Sans CJK SC", "WenQuanYi Zen Hei", "Microsoft YaHei", sans-serif' font-size="12.5">• 命名如 2026-12-25_novice01_singles，回家跑 badtrack analyze。</text>
+</svg>
