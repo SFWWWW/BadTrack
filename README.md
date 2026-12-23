@@ -19,6 +19,16 @@
 
 ---
 
+## 🎨 BadTrack 产品与系统概念图
+
+![BadTrack 低成本可穿戴羽毛球眼动护目镜工业概念渲染图](docs/assets/badtrack_v1_product_render.jpg)
+
+![BadTrack 硬件外置安全架构与单/双打四维对比概念总览图](docs/assets/badtrack_concept_overview.png)
+
+![BadTrack 真实球场多机位同步采集与离线分析生态概念图](docs/assets/badtrack_court_ecosystem.jpg)
+
+---
+
 ## 🚨 红外眼动与穿戴安全红线（必读）
 
 > [!CAUTION]
